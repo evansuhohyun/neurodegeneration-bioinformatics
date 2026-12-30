@@ -17,7 +17,7 @@ REPO_URL = "https://github.com/evansuhohyun-927/neurodegeneration-bioinformatics
 SOURCES = (
     [f"lessons/week-{i}/*.md" for i in range(7)]
     + ["lessons/supplement/*.md"]
-    + [f"lessons/advanced/{p}-*/*.md" for p in "ACDEGHIK"]  # B(MATLAB)는 Colab에서 실행 불가라 제외
+    + [f"lessons/advanced/{p}-*/*.md" for p in "ACDEGHIKL"]  # B(MATLAB)는 Colab에서 실행 불가라 제외
     + ["crash-course/*.md"]
 )
 SKIP_SECTIONS = ("퀴즈", "체크리스트")
@@ -43,6 +43,9 @@ NEEDS_OUTPUT_OF = {
     (W3 + "day-20.md", '"de_table.csv"'): "Day 15–18",
     (W3 + "day-21.md", '"pathway_table.csv"'): "Day 15–20",
     ("lessons/week-4/day-25.md", "file_list.csv"): "Day 24(PADS 데이터 내려받기)",
+    ("lessons/advanced/L-deep-learning/day-L3.md", "data/gaitpdb/splits.csv"): "Day L2(실제 데이터로 해보기)",
+    ("lessons/advanced/L-deep-learning/day-L4.md", "data/gaitpdb/splits.csv"): "Day L2(실제 데이터로 해보기)",
+    ("lessons/advanced/L-deep-learning/day-L5.md", "data/gaitpdb/splits.csv"): "Day L2(실제 데이터로 해보기)",
 }
 # 첫 줄이 "# a5_data.R"처럼 파일 이름이고 뒤 블록이 source()로 부르는 R 블록은 그 파일로 저장한다
 R_DATA_FILE = re.compile(r"^#\s*([\w.-]+\.R)\b")

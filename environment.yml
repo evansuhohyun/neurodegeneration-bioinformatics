@@ -16,6 +16,7 @@ dependencies:
   - statsmodels
   - pywavelets   # 심화 C (wavelet)
   - rdkit        # 심화 G (분자 표현)
+  - pytorch-cpu  # 심화 L (1D CNN)
   - biopython    # 보충 단원 검산용 (선택)
   - pip
   - pip:

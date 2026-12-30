@@ -37,6 +37,7 @@ export default defineConfig({
         group('심화 I — 보행분석 이론 노트', 'lessons/advanced/i-gait-theory'),
         group('심화 J — 생체역학 연구방법 교재 노트', 'lessons/advanced/j-biomechanics-methods'),
         group('심화 K — 멀티모달 FOG 데이터 분석', 'lessons/advanced/k-multimodal-fog'),
+        group('심화 L — 보행 신호 딥러닝', 'lessons/advanced/l-deep-learning'),
         group('Crash Course', 'crash-course'),
         {
           label: '참고',
